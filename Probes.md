@@ -1,4 +1,6 @@
-
+# Method
+The method we used was a poll. We described all the features in a three-page document and asked participants to put yellow dots next to their three favorite features. If participants had any questions or suggestions, they could write them on post-it notes and stick them on the corresponding feature. We will prioritise the top three features with the most votes and focus on developing those features first.
+# Figures
 <img width="436" alt="image" src="https://github.com/user-attachments/assets/3241a8a2-bda7-4b11-9d72-e22e4aeb94d7">
 (figure.1)
 <img width="468" alt="image" src="https://github.com/user-attachments/assets/2f9bc39d-4c6b-4fdc-88df-8a860309a1b5">
