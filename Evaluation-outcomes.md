@@ -7,7 +7,7 @@
 ## Section 1: General Experience
 ### “On a scale of 1 to 10, how satisfied are you with the system overall?”
 > Participant 1: 8
-> Participant 2: It looks interesting! I definetly give it 9.5.
+<br> Participant 2: It looks interesting! I definetly give it 9.5.
 ### “What is the feature you use the most and why?”
 > Participant 1: The "View Record" function is useful for me because I often need to write project documentation. This feature helps me reflect on the project and retrieve past information when needed.
 > Participant 2: I perfer the heart sending feature. You know, oral agreement in online meeting is never as strong as visual things. I'd like to engage more since I wanna receive the heart as a kind of reward.
