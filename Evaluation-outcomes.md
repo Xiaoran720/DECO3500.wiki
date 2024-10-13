@@ -1,5 +1,5 @@
 # Key Findings
-1. Satisfaction with quickly catch up when returning from absence,  usefulness at home. 
+1. Satisfaction with quickly catch up when returning from absence,  usefulness at home.
 2. Compared to traditional meeting software, they felt less pressure and mentioned that interactive features like sending hearts helped bridge emotional gaps and made them more eager to engage.
 3. They found the page layout and interaction design intuitive and aligned with their usual habits, making it easy to understand and use.
 4. Adding visual aids to the catch-up messages could significantly enhance users’ ability to quickly grasp key points.
@@ -10,7 +10,7 @@
 <br> Participant 2: It looks interesting! I definetly give it 9.5.
 ### “What is the feature you use the most and why?”
 > Participant 1: The "View Record" function is useful for me because I often need to write project documentation. This feature helps me reflect on the project and retrieve past information when needed.
-> Participant 2: I perfer the heart sending feature. You know, oral agreement in online meeting is never as strong as visual things. I'd like to engage more since I wanna receive the heart as a kind of reward.
+<br> Participant 2: I perfer the heart sending feature. You know, oral agreement in online meeting is never as strong as visual things. I'd like to engage more since I wanna receive the heart as a kind of reward.
 ### “Is there anything that frequently frustrates you when using the system?”
 > Participant 1: Some functions are unclear, and I need to take time to figure out what they do.
 > Participant 2: Not really, I won't be strict with it since it better than zoom and teams meeting for me.
@@ -18,30 +18,30 @@
 ## Section 2: Ease of Use
 ### “Can you describe how easy or difficult it was to accomplish your tasks while brainstorming?”
 > Participant 1: I could easily complete most of tasks.
-> Participant 2: Well, it's quite easy, most of the elements I can easily understanding and there are quite similar with the elements in other websites. But, I must say, the tracking message which I received after suddenly leacve is surprised cause I neven realized the function before you told me.
+<br> Participant 2: Well, it's quite easy, most of the elements I can easily understanding and there are quite similar with the elements in other websites. But, I must say, the tracking message which I received after suddenly leacve is surprised cause I neven realized the function before you told me.
 ### “Were there any specific features or functionalities that you found confusing?”
 > Participant 1: The "Leave" button and "Post a question" function are a bit confusing to me, I'm not entirely sure what they are specifically designed for.
-> Participant 2: Not really, there are quite clear.
+<br> Participant 2: Not really, there are quite clear.
 
 ## Section 3: User Engagement and Interaction
 ### “How would you describe your level of engagement with the system during use?”
 > Participant 1: I felt very engaged because the feedback function encourages me to focus more on others' speaking.
-> Participant 2: As a mentioned before, the heart features will increase my level of engagement.
+<br> Participant 2: As a mentioned before, the heart features will increase my level of engagement.
 
 ## Section 4: Support for Collaboration (if applicable)
 ### “How does the system help you collaborate with your team?”
 >  Participant 1: The "post a question' function encourage all members to response and engage, which make the collaborate more effectively.
->  Participant 2: It helps team cohersion I believe, because it creates an relaxing and lively digital atmosphare overall. Also, less perssure faced since there are assitance to track the progress.
+<br>  Participant 2: It helps team cohersion I believe, because it creates an relaxing and lively digital atmosphare overall. Also, less perssure faced since there are assitance to track the progress.
 ### “Were there any challenges you faced when working with others through the system?”
 >  Participant 1: There was not any challenges.
->  Participant 2: Emmm....I cann't really think about anything.
+<br>  Participant 2: Emmm....I cann't really think about anything.
 
 ## Section 5: Suggestions for Improvement
 ### “If you could change one thing about the system, what would it be?”
 >  Participant 1: For the "What You Have Missed" function, maybe you could incorporate AI to summarise the content. This would help users quickly catch up with the meeting rather than having to go through all the information.
->  Participant 2: The track-back messages could be more visualized.
+<br> Participant 2: The track-back messages could be more visualized.
 ### “How do you think we could improve the user experience overall?”
 >  Participant 1: Don’t just design all the functions the same way and place them all in the top-left corner of the screen. Maybe you could adjust and categosize them to create a better hierarchy for different functions.
->  Participants 2: Like adding bullet point or summarise as a mindmap for quicker recognizing.
+<br>  Participants 2: Like adding bullet point or summarise as a mindmap for quicker recognizing.
 
 [User Satisfaction Interview Protocol.pdf](https://github.com/user-attachments/files/17354726/User.Satisfaction.Interview.Protocol.pdf)
