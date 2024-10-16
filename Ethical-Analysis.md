@@ -1,15 +1,3 @@
-## Research Phase
-1. Participants consents before interview & Observation.
-
-## Design & Implementation Phase
-### Data Privacy
-1. Individual Data Privacy (**Onging**): Replace traditional video with virtual avatars to avoid capturing sensitive items at home.
-2. Team Data Privacy (**Ongoing**): When ending a meeting autonomously, prompt the user with an option to ask if they would like to save any data from the session.
-3. AI-related data privacy （**tech challenge**）: Implement restrictions on AI from using the content discussed during meetings for learning purposes to prevent potential leakage of creative business ideas. This can include disabling AI's access to sensitive conversations or allowing users to opt out of AI-based data retention for added confidentiality.
-
-## Product
-1. Data Breach
-2. Since the participants use avatars rather than real faces, it takes more time to familiarise themselves with each other when they meet face to face off line.
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -803,7 +791,7 @@ table.MsoTableGrid
 Phase | Ethical   Issue | Description | Mitigation
 -- | -- | -- | --
 User Research | Informed   Consent | Conducting research without obtaining informed consent may   violate the rights and interests of participants | Clarify the purpose of the study, the process, the   potential risks and the rights of the participants before the study starts,   put these in informed consents for them to sign, and give the participants   the freedom to decide whether or not to take part, as well as ensuring that   they can withdraw from the study at any time.
-Design   & Implementation Phase | Privacy | Since we   have a feature of viewing meeting content, which means the project record all   things happened during the meeting, including conversations, chats, screen   sharing, whiteboard sharing, etc. This data, especially if it involves   sensitive information, can be leaked. |  
+Design   & Implementation Phase | Privacy | Since our project includes a feature for viewing meeting content, it records everything that happens during the meeting, including conversations, chats, screen sharing, and whiteboard sharing. This data, especially if it contains sensitive information, is at risk of being leaked. |  We will inform users before the start of the meeting that by enabling the recording, they agree that all shared information will be recorded. Alternatively, they can choose not to have the meeting recorded.
 -- | Data Transparency | Users do   not understand how their data is collected, stored and used, and these data   may be leaked to third-party organisations. | We   will ensure that users are provided with a clear privacy policy when using   the service, are informed about how their data is processed and are allowed   to withdraw data authorisation.
 -- | Surveillance | Our product contains features that detect the distance   between the user and the screen, which will track some off-screen behaviour.   This can make users feel that their privacy is being invaded, especially   without their knowledge. | When introducing this feature, we will inform users in   advance and allow them to choose whether to agree or not.
 -- | Unauthorised   recording | The recording of the content of the meeting may appear to   be agreeable to some users and disagreeable to others. | Recording   of meetings should only be done with the consent of all members of the   meeting.
