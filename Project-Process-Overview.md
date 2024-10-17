@@ -4,7 +4,7 @@
 https://deco3500-c9145.web.app
 <br>
 <img height="350" alt="image" src="https://github.com/user-attachments/assets/52ab2cb3-98c4-4b54-905e-b2062cbbcc0d">
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/d8f70584-3af9-4616-8eb4-e2c7e73d2352">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/d8f70584-3af9-4616-8eb4-e2c7e73d2352">
 ## Instruction of Use
 CreatiFlow is a web-based online meeting platform that supports access from various devices. To be fully functional, it requires a proximity sensor for its “leave mode.” It offers two core and innovative features: non-verbal interactions and the leave mode. During brainstorming meeting, participants can use non-verbal interactions like heart and thumbs-up clicks as a form of engagement. These actions serve as rewards for active participation and provide instant feedback. If a participant steps away, the leave mode automatically activates when the sensor detects their absence. During this mode, key messages uploaded by other participants are summarized in a pop-up window, helping the returning participant quickly catch up with the group’s brainstorming progress. After the meeting, the accumulated heart and thumbs-up clicks convert into points, which can be used to purchase decorations for customizing the participant’s avatar, adding a fun and engaging element to the overall experience.
 
