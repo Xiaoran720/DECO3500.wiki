@@ -31,6 +31,7 @@ User testing yielded high satisfaction, confirming the usability and value of th
 ## Individual Contribution
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/12709908-cb4f-44c4-88e2-068580add2e7">
 <br>
+
 ## References
 1. Branch, B., Mirowski, P., Ppali, S., Von Jungenfeld, R., Allain, P., & Efstratiou, C. (2023). Mirror Placement Matters in Remote Collaboration. _Extended Abstracts of the 2023 CHI Conference on Human Factors in Computing Systems_, 1–8. https://doi.org/10.1145/3544549.3585798
 2. Lee, J. H. (2024). Cognitive Operations and Patterns in Remote Design Collaboration: A Protocol Study. _Proceedings of the 16th Conference on Creativity & Cognition_, 493–498. https://doi.org/10.1145/3635636.3664258
