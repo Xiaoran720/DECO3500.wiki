@@ -29,7 +29,7 @@ We adjusted the theme color to orange based on the mood board, creating an activ
 ### 6. Iterative Testing and Feedback Integration
 User testing yielded high satisfaction, confirming the usability and value of the platform. Users reported feeling less pressure compared to traditional meeting systems and mentioned that interactive features like sending hearts helped bridge emotional gaps, making them more eager to participate. However, feedback indicated that the navigation needed to be more intuitive. In response, we adjusted the layout, moving key features from the bottom right to the top right for easier access. Users also suggested adding visual aids to the catch-up messages to improve their ability to quickly grasp key points, which is something we plan to address in future updates.
 ## Individual Contribution
-![image](https://github.com/user-attachments/assets/e7d57e67-5e9c-410e-a838-02453395010f)
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/8296b5ca-9355-482c-8840-0b7c74889223">
 ## References
 1. Branch, B., Mirowski, P., Ppali, S., Von Jungenfeld, R., Allain, P., & Efstratiou, C. (2023). Mirror Placement Matters in Remote Collaboration. _Extended Abstracts of the 2023 CHI Conference on Human Factors in Computing Systems_, 1–8. https://doi.org/10.1145/3544549.3585798
 2. Lee, J. H. (2024). Cognitive Operations and Patterns in Remote Design Collaboration: A Protocol Study. _Proceedings of the 16th Conference on Creativity & Cognition_, 493–498. https://doi.org/10.1145/3635636.3664258
