@@ -19,7 +19,7 @@ The initial research revealed social isolation. Upon further analysis, we found 
 ### 2. Design Brainstorming
 To tackle these problems, we brainstormed a wide range of features as shown in prototype . Using user probes, we gathered insights from a user perspective and prioritized virtual avatars, the heart and thumbs-up interaction, and meeting history as the key features.
 ![image](https://github.com/user-attachments/assets/31f11194-8543-4943-9f55-c1844e02b2af)
-### 3. Retaining the Reward System and Whiteboard
+### 3. Retaining the Point System and Whiteboard
 Although the point system and whiteboard were not the most favored features in the user probe, interviews highlighted user interest in gamification elements, leading us to recognize the value of rewards in fostering engagement. According to Self-Determination Theory, rewards can stimulate users’ intrinsic motivation. The ability to redeem points for avatar customization also offers a personalized experience, supporting users’ autonomy and competence. Whiteboard is also neccessary for effective and efficient communication mentioned by users, expecially for abstractive UI artefacts. 
 ### 4. Leave Mode
 In the initial prototype, we hadn’t considered solutions for home-based interruptions. However, the importance of the meeting history feature identified through probes inspired us to design the “leave mode” with AI-generated meeting summaries. This decision was guided by Distributed Cognition Theory, which emphasizes the role of external tools in supporting cognitive processes. By automatically providing summaries of missed content, we reduced the cognitive load on users returning to meetings, allowing them to catch up quickly and seamlessly re-engage in discussions.
