@@ -1,3 +1,43 @@
+# Test Protocol
+User Satisfaction Interview Protocol 
+Participant requirements: 4-5 UI Designers who have experience of remote 
+brainstorming. 
+Material Prepare: Phone to record, paper to take notes. 
+Process: 
+1. Introduction: “Thank you for participating in this interview. We are looking to 
+understand how satisffed you are with the CreatiFlow and your overall experience using 
+it. Your feedback will help us improve future iterations of the system. It takes about 
+10mins, are you free to do so?" 
+2. Informed Consent: Inform the participant that their responses will be conffdential 
+and that the session will be recorded for analysis purposes, but no personally 
+identiffable information will be shared. 
+3. Introducing the CreatiFllow. 
+4. Interview Questions: 
+▪ Section 1: General Experience 
+“On a scale of 1 to 10, how satisffed are you with the system overall?” 
+“What is the feature you use the most and why?” 
+“Is there anything that frequently frustrates you when using the system?” 
+▪ Section 2: Ease of Use 
+“Can you describe how easy or difficult it was to accomplish your tasks?” 
+“Were there any speciffc features or functionalities that you found confusing?” 
+▪ Section 3: User Engagement and Interaction 
+“How would you describe your level of engagement with the system during use?” 
+“When using the system, did you feel like it provided enough guidance or 
+feedback when you made an error?” 
+▪ Section 4: Support for Collaboration (if applicable): 
+ “How does the system help you collaborate with your team?” 
+ “Were there any challenges you faced when working with others through the 
+system?” 
+▪ Section 5: Suggestions for Improvement  “If you could change one thing about the system, what would it be?” 
+ “How do you think we could improve the user experience overall?” 
+5. Closing 
+" Is there anything else you would like to share that we haven’t covered?" 
+ “Thank you again for your time and feedback. We will be analyzing the 
+responses to make improvements and ensure the system better meets user 
+needs. If you have any additional thoughts later, feel free to reach out.” 
+
+
+
 # Key Findings
 1. Satisfaction with quickly catch up when returning from absence,  usefulness at home.
 2. Compared to traditional meeting software, they felt less pressure and mentioned that interactive features like sending hearts helped bridge emotional gaps and made them more eager to engage.
