@@ -1,5 +1,7 @@
 ## Conference Poster
-[CreatiFlow.pdf](https://github.com/user-attachments/files/17390270/CreatiFlow.pdf)
+![image](https://github.com/user-attachments/assets/63c930ef-66a3-4867-ae79-dee1246bf048)
+![image](https://github.com/user-attachments/assets/6a69b984-5322-4fbb-8da6-5cdb8893b538)
+
 ## Link for CreatiFlow Prototype
 https://deco3500-c9145.web.app
 <br>
